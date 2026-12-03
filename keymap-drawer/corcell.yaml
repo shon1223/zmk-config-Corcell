@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: corcell}
 layers:
   default:
-  - ESC
+  - TAB
   - Q
   - W
   - E
@@ -9,11 +9,11 @@ layers:
   - T
   - Y
   - U
-  - {t: I, h: '5'}
+  - I
   - O
   - P
   - BSPC
-  - TAB
+  - {t: CAPS, h: LSHIFT}
   - A
   - S
   - D
@@ -23,79 +23,79 @@ layers:
   - J
   - K
   - L
-  - ':'
+  - ;
   - RET
-  - LSHFT
+  - LCTRL
   - Z
   - X
   - C
   - V
   - B
-  - '9'
-  - '8'
+  - LGUI
+  - DEL
   - N
   - M
-  - ','
-  - .
-  - UP
-  - '?'
-  - LCTRL
-  - LGUI
+  - {t: ',', s: '!'}
+  - {t: ., s: '?'}
+  - ''''
+  - {t: _, s: '|'}
+  - Sft+INT3
+  - ''
+  - ''
   - LALT
-  - {t: F16, h: L1}
-  - {t: F17, h: L2}
-  - SPACE
-  - SPACE
-  - {t: F18, h: L3}
-  - {t: A, h: '5'}
-  - LEFT
-  - DOWN
-  - RIGHT
+  - {t: SPACE, h: '2'}
+  - {t: DEL, h: '1'}
+  - {t: '-', h: '1'}
+  - {t: SPACE, h: '2'}
+  - ''
+  - ESC
+  - ''
+  - ''
   '1':
   - {t: ▽, type: trans}
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - '6'
+  - Sft+2
+  - '['
   - '7'
   - '8'
   - '9'
-  - '0'
+  - Sft+1
+  - Sft+2
+  - Sft+3
+  - Sft+4
+  - '['
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - Sft+7
+  - Sft+6
+  - '4'
+  - '5'
+  - '6'
+  - Sft+6
+  - Sft+7
+  - Sft+3
+  - '#'
+  - ']'
   - {t: ▽, type: trans}
-  - '"'
-  - ;
+  - {t: ▽, type: trans}
   - /
   - '-'
-  - KP PLUS
+  - '1'
+  - '2'
+  - '3'
+  - '0'
   - '='
-  - '"'
-  - ''''
+  - Sft+5
+  - Sft+0
+  - ','
+  - .
+  - '#'
+  - INT3
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -103,49 +103,49 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   '2':
+  - ESC
+  - HOME
+  - UP
+  - END
+  - PG UP
+  - Ctl+F
+  - F7
+  - F8
+  - F9
+  - F10
+  - F11
+  - F12
+  - {t: ▽, type: trans}
+  - LEFT
+  - DOWN
+  - RIGHT
+  - PG DN
+  - Alt+F
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - {t: ▽, type: trans}
+  - Ctl+Sft+Z
+  - Ctl+X
+  - Ctl+C
+  - Ctl+V
+  - Ctl+Z
+  - PSCRN
+  - {t: ▽, type: trans}
+  - AL CALC
+  - Ctl+N
+  - Ctl+M
+  - Gui+S
+  - Gui+R
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -200,7 +200,7 @@ layers:
   - {t: ▽, type: trans}
   - ''
   - {t: ▽, type: trans}
-  - '&studio_unlock'
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: BT, h: '3'}
@@ -264,7 +264,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
