@@ -25,7 +25,7 @@
         under_pipe: underscore_pipe {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&kp UNDER>, <&kp PIPE>;
+            bindings = <&kp LS(INT1)>, <&kp LS(INT3)>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
     };
