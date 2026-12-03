@@ -23,12 +23,6 @@
 };
 
 / {
-    corcell_right_slot1_vertical_scroll_mapper: corcell_right_slot1_vertical_scroll_mapper {
-        compatible = "zmk,input-processor-vertical-scroll";
-        #input-processor-cells = <0>;
-        type = <INPUT_EV_REL>;
-    };
-
     corcell_right_slot1_auto_mouse_layer: corcell_right_slot1_auto_mouse_layer {
         compatible = "zmk,input-processor-temp-layer";
         #input-processor-cells = <2>;
@@ -41,14 +35,13 @@
     status = "okay";
     device = <&corcell_right_slot1_paw3222>;
     input-processors =
-        <&corcell_right_slot1_auto_mouse_layer 4 700>,
+        <&corcell_right_slot1_auto_mouse_layer 4 1000>,
         <&mouse_runtime_input_processor>;
 
     scroll_layer {
         layers = <5>;
         input-processors =
-            <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
-            <&corcell_right_slot1_vertical_scroll_mapper>,
+            <&zip_xy_to_scroll_mapper>,
             <&scroll_runtime_input_processor>;
     };
 };
@@ -67,15 +60,14 @@
      * here cancels the x-invert/y-invert baked into the runtime processor.
      */
     input-processors =
-        <&corcell_right_slot1_auto_mouse_layer 4 700>,
+        <&corcell_right_slot1_auto_mouse_layer 4 1000>,
         <&zip_xy_transform (INPUT_TRANSFORM_X_INVERT | INPUT_TRANSFORM_Y_INVERT)>,
         <&mouse_runtime_input_processor>;
 
     scroll_layer {
         layers = <5>;
         input-processors =
-            <&zip_xy_transform (INPUT_TRANSFORM_Y_INVERT)>,
-            <&corcell_right_slot1_vertical_scroll_mapper>,
+            <&zip_xy_to_scroll_mapper>,
             <&scroll_runtime_input_processor>;
     };
 };
