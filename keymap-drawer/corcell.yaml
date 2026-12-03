@@ -39,22 +39,22 @@ layers:
   - {t: ., s: '?'}
   - ''''
   - {t: Sft+INT1, s: Sft+INT3}
+  - '5'
+  - ''
   - Sft+INT3
-  - ''
-  - ''
   - LALT
   - {t: SPACE, h: '2'}
   - {t: DEL, h: '1'}
   - {t: '-', h: '1'}
   - {t: SPACE, h: '2'}
   - ''
-  - ESC
+  - {t: ESC, h: '3'}
   - ''
-  - ''
+  - '5'
   '1':
   - {t: ▽, type: trans}
   - Sft+2
-  - '['
+  - '='
   - '7'
   - '8'
   - '9'
@@ -73,7 +73,7 @@ layers:
   - Sft+6
   - Sft+7
   - Sft+3
-  - '#'
+  - Sft+5
   - ']'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -83,7 +83,7 @@ layers:
   - '2'
   - '3'
   - '0'
-  - '='
+  - Sft+=
   - Sft+5
   - Sft+0
   - ','
@@ -136,8 +136,8 @@ layers:
   - PSCRN
   - {t: ▽, type: trans}
   - AL CALC
-  - Ctl+N
-  - Ctl+M
+  - Alt+N
+  - Alt+M
   - Gui+S
   - Gui+R
   - {t: ▽, type: trans}
@@ -200,8 +200,8 @@ layers:
   - {t: ▽, type: trans}
   - ''
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '&studio_unlock'
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: BT, h: '3'}
   '4':
@@ -294,7 +294,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
